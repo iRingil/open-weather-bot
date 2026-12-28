@@ -47,6 +47,9 @@
     <a href="https://github.com/astral-sh/ruff">
         <img alt="Ruff" src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json">
     </a>
+    <a href="https://github.com/iRingil/open-weather-bot/actions/workflows/audit.yml">
+        <img src="https://github.com/iRingil/open-weather-bot/actions/workflows/audit.yml/badge.svg" alt="Audit">
+    </a>
     <a href="https://github.com/iRingil/open-weather-bot/actions/workflows/lint.yml">
         <img src="https://github.com/iRingil/open-weather-bot/actions/workflows/lint.yml/badge.svg" alt="Lint">
     </a>
